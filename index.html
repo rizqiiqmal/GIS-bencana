@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SIG Bencana Indonesia: Terkini & Analisis</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" /> 
+</head>
+<body>
+    
+    <div class="main-container">
+        <div id="sidebar">
+            <h1 class="project-title">🚨 GIS Dashboard Bencana</h1>
+            
+            <div id="filter-controls">
+                <h3>Filter Data</h3>
+                <label for="jenisFilter">Jenis Bencana:</label>
+                <select id="jenisFilter">
+                    <option value="Semua">Semua Jenis</option>
+                </select>
+                
+                <label for="wilayahFilter">Wilayah (Provinsi):</label>
+                <select id="wilayahFilter">
+                    <option value="Semua">Semua Wilayah</option>
+                </select>
+            </div>
+            
+            <h3>Statistik Cepat</h3>
+            <div id="data-display">
+                <p>Memuat ringkasan data...</p>
+            </div>
+            
+            <p class="footer">Data terkini berdasarkan liputan media 2025/2026. Sumber: BNPB/Media Terverifikasi</p>
+        </div>
+        
+        <div id="map"></div> 
+    </div>
+
+    <div id="detail-section">
+        <h3>Daftar Kejadian Terfilter (<span id="count-display">0</span>)</h3>
+        <div id="cards-container">
+            </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

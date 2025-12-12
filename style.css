@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #e74c3c; 
+    --accent-color: #3498db; 
+    --bg-light: #ecf0f1; 
+    --text-dark: #2c3e50;
+    --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.1); 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light); 
+}
+
+.main-container {
+    display: flex;
+    height: 75vh; 
+    padding: 30px; 
+    gap: 30px; 
+}
+
+/* --- SIDEBAR & FILTER --- */
+#sidebar {
+    width: 300px; 
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px; 
+    box-shadow: var(--shadow-subtle);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.project-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.8em;
+    border-bottom: 4px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+#filter-controls h3 {
+    color: var(--text-dark);
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+#filter-controls label {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+#filter-controls select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+#data-display {
+    margin-top: 30px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+#data-display p {
+    margin: 6px 0;
+    font-size: 0.9em;
+}
+
+#data-display b {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+.footer {
+    font-size: 0.75em;
+    color: #95a5a6;
+    margin-top: 20px;
+}
+
+/* --- PETA CONTAINER (Wadah Peta) --- */
+#map {
+    flex-grow: 1; 
+    height: 100%;
+    border-radius: 12px; 
+    box-shadow: var(--shadow-subtle);
+    border: 3px solid #ffffff; 
+}
+
+/* --- DETAIL SECTION (Card) --- */
+#detail-section {
+    padding: 0 40px 30px 40px; 
+    background-color: var(--bg-light); 
+}
+
+#detail-section h3 {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+#cards-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+}
+
+.flood-card {
+    min-width: 350px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-left: 5px solid var(--primary-color); 
+}
+
+.flood-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.card-info-detail {
+    font-size: 0.85em;
+    color: #7f8c8d;
+    margin: 4px 0;
+}
+
+.card-berita {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #ecf0f1;
+    font-style: italic;
+    font-size: 0.9em;
+    color: var(--accent-color);
+}
